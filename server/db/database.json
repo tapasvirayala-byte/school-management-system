@@ -1,0 +1,348 @@
+{
+  "users": [
+    {
+      "id": "usr_admin",
+      "createdAt": "2026-08-09T14:57:52.102Z",
+      "name": "Dr. Robert Vance",
+      "email": "admin@school.com",
+      "password": "$2a$10$OYUZl6zBjR/msORV9HeXM.0baUiDGDQ9OSvvVTAuL/bb5HIgHVnfG",
+      "role": "ADMIN",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
+      "phone": "+1 555-0192",
+      "department": "School Administration"
+    },
+    {
+      "id": "usr_principal",
+      "createdAt": "2026-08-09T14:57:52.103Z",
+      "name": "Dr. Evelyn Vance",
+      "email": "principal@school.com",
+      "password": "$2a$10$OYUZl6zBjR/msORV9HeXM./eMgD2QbC7z0C1.bqmtLx.zFNahK4di",
+      "role": "PRINCIPAL",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80",
+      "phone": "+1 555-0100",
+      "department": "Office of the Principal"
+    },
+    {
+      "id": "usr_teacher1",
+      "createdAt": "2026-08-09T17:58:01.745Z",
+      "name": "Sarah Jenkins",
+      "email": "teacher@school.com",
+      "password": "$2a$10$OYUZl6zBjR/msORV9HeXM.SKSElQ9jkWbDCfRZkkLVywl4Btsfhzm",
+      "role": "TEACHER",
+      "assignedClass": "10th sec-A",
+      "phone": "+1 555-0144",
+      "department": "Mathematics"
+    }
+  ],
+  "students": [],
+  "teachers": [],
+  "classes": [
+    {
+      "id": "1786288766491vk3u3",
+      "createdAt": "2026-08-09T15:19:26.491Z",
+      "className": "LKG",
+      "section": "sec-A",
+      "roomNo": "Classroom LKG-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.969Z"
+    },
+    {
+      "id": "178628876649247hrr",
+      "createdAt": "2026-08-09T15:19:26.492Z",
+      "className": "LKG",
+      "section": "sec-B",
+      "roomNo": "Classroom LKG-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:28:06.404Z"
+    },
+    {
+      "id": "17862887664925ajco",
+      "createdAt": "2026-08-09T15:19:26.492Z",
+      "className": "UKG",
+      "section": "sec-A",
+      "roomNo": "Classroom UKG-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.970Z"
+    },
+    {
+      "id": "1786288766493uzi7y",
+      "createdAt": "2026-08-09T15:19:26.493Z",
+      "className": "UKG",
+      "section": "sec-B",
+      "roomNo": "Classroom UKG-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.970Z"
+    },
+    {
+      "id": "1786288766493qs37o",
+      "createdAt": "2026-08-09T15:19:26.493Z",
+      "className": "1st",
+      "section": "sec-A",
+      "roomNo": "Classroom 1st-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.971Z"
+    },
+    {
+      "id": "17862887664932mzpc",
+      "createdAt": "2026-08-09T15:19:26.493Z",
+      "className": "1st",
+      "section": "sec-B",
+      "roomNo": "Classroom 1st-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.971Z"
+    },
+    {
+      "id": "1786288766494wjshp",
+      "createdAt": "2026-08-09T15:19:26.494Z",
+      "className": "2nd",
+      "section": "sec-A",
+      "roomNo": "Classroom 2nd-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.971Z"
+    },
+    {
+      "id": "1786288766494l02c1",
+      "createdAt": "2026-08-09T15:19:26.494Z",
+      "className": "2nd",
+      "section": "sec-B",
+      "roomNo": "Classroom 2nd-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.972Z"
+    },
+    {
+      "id": "1786288766494xjbwp",
+      "createdAt": "2026-08-09T15:19:26.494Z",
+      "className": "3rd",
+      "section": "sec-A",
+      "roomNo": "Classroom 3rd-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.972Z"
+    },
+    {
+      "id": "1786288766495os3hy",
+      "createdAt": "2026-08-09T15:19:26.495Z",
+      "className": "3rd",
+      "section": "sec-B",
+      "roomNo": "Classroom 3rd-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.972Z"
+    },
+    {
+      "id": "17862887664954gx89",
+      "createdAt": "2026-08-09T15:19:26.495Z",
+      "className": "4th",
+      "section": "sec-A",
+      "roomNo": "Classroom 4th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.973Z"
+    },
+    {
+      "id": "1786288766496os2qe",
+      "createdAt": "2026-08-09T15:19:26.496Z",
+      "className": "4th",
+      "section": "sec-B",
+      "roomNo": "Classroom 4th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.973Z"
+    },
+    {
+      "id": "1786288766496j8wh9",
+      "createdAt": "2026-08-09T15:19:26.496Z",
+      "className": "5th",
+      "section": "sec-A",
+      "roomNo": "Classroom 5th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.973Z"
+    },
+    {
+      "id": "1786288766497w3k83",
+      "createdAt": "2026-08-09T15:19:26.497Z",
+      "className": "5th",
+      "section": "sec-B",
+      "roomNo": "Classroom 5th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.973Z"
+    },
+    {
+      "id": "1786288766497nlpj0",
+      "createdAt": "2026-08-09T15:19:26.497Z",
+      "className": "6th",
+      "section": "sec-A",
+      "roomNo": "Classroom 6th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.974Z"
+    },
+    {
+      "id": "17862887664973kpom",
+      "createdAt": "2026-08-09T15:19:26.497Z",
+      "className": "6th",
+      "section": "sec-B",
+      "roomNo": "Classroom 6th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.974Z"
+    },
+    {
+      "id": "1786288766498k957n",
+      "createdAt": "2026-08-09T15:19:26.498Z",
+      "className": "7th",
+      "section": "sec-A",
+      "roomNo": "Classroom 7th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.974Z"
+    },
+    {
+      "id": "17862887664982kb4g",
+      "createdAt": "2026-08-09T15:19:26.498Z",
+      "className": "7th",
+      "section": "sec-B",
+      "roomNo": "Classroom 7th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.975Z"
+    },
+    {
+      "id": "1786288766498urgx3",
+      "createdAt": "2026-08-09T15:19:26.498Z",
+      "className": "8th",
+      "section": "sec-A",
+      "roomNo": "Classroom 8th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.975Z"
+    },
+    {
+      "id": "1786288766499msbgd",
+      "createdAt": "2026-08-09T15:19:26.499Z",
+      "className": "8th",
+      "section": "sec-B",
+      "roomNo": "Classroom 8th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.975Z"
+    },
+    {
+      "id": "1786288766499wkpgi",
+      "createdAt": "2026-08-09T15:19:26.499Z",
+      "className": "9th",
+      "section": "sec-A",
+      "roomNo": "Classroom 9th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.976Z"
+    },
+    {
+      "id": "17862887665004td7a",
+      "createdAt": "2026-08-09T15:19:26.500Z",
+      "className": "9th",
+      "section": "sec-B",
+      "roomNo": "Classroom 9th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.976Z"
+    },
+    {
+      "id": "17862887665001p6pl",
+      "createdAt": "2026-08-09T15:19:26.500Z",
+      "className": "10th",
+      "section": "sec-A",
+      "roomNo": "Classroom 10th-SEC-A",
+      "classTeacher": "Unassigned",
+      "studentCount": 5,
+      "updatedAt": "2026-08-09T18:07:20.976Z"
+    },
+    {
+      "id": "1786288766500t53yh",
+      "createdAt": "2026-08-09T15:19:26.500Z",
+      "className": "10th",
+      "section": "sec-B",
+      "roomNo": "Classroom 10th-SEC-B",
+      "classTeacher": "Unassigned",
+      "studentCount": 0,
+      "updatedAt": "2026-08-09T18:07:20.977Z"
+    }
+  ],
+  "subjects": [],
+  "timetables": [
+    {
+      "id": "17862928036882t8ip",
+      "createdAt": "2026-08-09T16:26:43.688Z",
+      "className": "10th",
+      "section": "A",
+      "day": "Monday",
+      "period": 1,
+      "time": "08:30 AM - 09:20 AM",
+      "subject": "Mathematics",
+      "teacher": "Sarah Jenkins",
+      "room": "Room 301"
+    }
+  ],
+  "attendance": [],
+  "exams": [],
+  "marks": [],
+  "fees": [],
+  "notices": [],
+  "calendar": [
+    {
+      "id": "cal_1",
+      "createdAt": "2026-08-09T18:25:22.977Z",
+      "title": "Independence Day Holiday",
+      "date": "2026-08-15",
+      "category": "Gazetted Holiday",
+      "description": "National Holiday"
+    },
+    {
+      "id": "cal_2",
+      "createdAt": "2026-08-09T18:25:22.977Z",
+      "title": "Parent-Teacher Meeting (PTM)",
+      "date": "2026-08-20",
+      "category": "PTM",
+      "description": "Quarterly Parent Interaction"
+    },
+    {
+      "id": "cal_3",
+      "createdAt": "2026-08-09T18:25:22.978Z",
+      "title": "Mid-Term Examinations",
+      "date": "2026-09-15",
+      "category": "Examination",
+      "description": "Mid-Term Exams LKG-10th"
+    },
+    {
+      "id": "cal_4",
+      "createdAt": "2026-08-09T18:25:22.979Z",
+      "title": "Diwali Festive Break",
+      "date": "2026-11-01",
+      "category": "Vacation",
+      "description": "School closed for Diwali"
+    }
+  ],
+  "settings": [
+    {
+      "id": "1786334215660q0elq",
+      "createdAt": "2026-08-10T03:56:55.660Z",
+      "type": "GATEWAY_CONFIG",
+      "provider": "Twilio / WhatsApp Business Cloud API",
+      "senderHeader": "EDUPILOT-OFFICIAL",
+      "officialPhone": "+1 800 555 EDUPILOT",
+      "privacyMasking": "ENABLED (Personal Staff Numbers Masked 100%)",
+      "status": "ACTIVE",
+      "updatedAt": "2026-08-10T03:57:52.759Z"
+    }
+  ]
+}
