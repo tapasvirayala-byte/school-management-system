@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { ThemeProvider } from './context/ThemeContext';
 import Sidebar from './components/Sidebar';
@@ -87,6 +88,7 @@ export default function App() {
     <ThemeProvider>
       <AuthProvider>
         <MainLayout />
+        <Analytics />
       </AuthProvider>
     </ThemeProvider>
   );
